@@ -39,8 +39,8 @@ They work as a system: every tool can emit findings as syslog, and **Loglight** 
 
 Every YouTube lesson has a written companion: notes, a lab, a verification checklist and a quiz, with a certificate at the end. Independent training; not affiliated with Cisco.
 
-- [**FMC & FTD Study Pack**](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=profile&utm_campaign=studypack) — Cisco Secure Firewall, 15 modules
-- [**Cisco ISE Study Pack**](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=profile&utm_campaign=studypack_ise) — 62 use cases, from 802.1X to TrustSec
+- [**FMC & FTD Study Pack**](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=profile&utm_campaign=studypack) — Cisco Secure Firewall for 300-710 SNCF, 136 lessons in 16 modules (incl. an Exam Gap module)
+- [**Cisco ISE Study Pack**](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=profile&utm_campaign=studypack_ise) — Cisco ISE for 300-715 SISE, 62 use cases from 802.1X to TrustSec
 - Need a second pair of eyes? [FMC/FTD Health Check](https://whop.com/nizar-tuanku/fmc-ftd-health-check/?utm_source=github&utm_medium=profile) · [Firewall Migration Config Review](https://whop.com/nizar-tuanku/firewall-migration-review/?utm_source=github&utm_medium=profile) — fixed price, async, no access to your systems
 
 ### Writing and video
