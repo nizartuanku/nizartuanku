@@ -15,6 +15,8 @@ Nizar Tuanku builds **Hexward Labs**: self-hosted Cybersecurity tools for MSPs a
 
 If one of these saves you an hour, a ⭐ on the repo is how the next engineer finds it.
 
+**Multi-vendor by design.** Cisco, Palo Alto, Check Point and Fortinet are the base for every Hexward tool that reads firewall data. RuleForge covers all four today. RuleHawk covers Cisco ASA and FortiGate, with Palo Alto and Check Point next.
+
 ### The whole line
 
 | Tool | The question it answers | Port |
