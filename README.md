@@ -35,7 +35,7 @@ If one of these saves you an hour, a ⭐ on the repo is how the next engineer fi
 | [AuditLight](https://github.com/nizartuanku/auditlight) | What would an assessor find — before the assessor does? | `:8431` |
 | [hexward-ai](https://github.com/nizartuanku/hexward-ai) | What does this finding mean, in plain words — without leaving my network? | `:8435` |
 
-They work as a system: every tool can emit findings as syslog, and **Loglight** folds them into kill-chain incidents. Pro and Team tiers (higher limits, more alert channels, team features) are on Whop — **[all products](https://whop.com/nizar-tuanku?utm_source=github&utm_medium=profile)**, 14-day trial, key delivered by DM right after checkout. Running Cisco Secure Firewall? [Firewall Operations Platform](https://whop.com/nizar-tuanku/firewall-ops-platform?utm_source=github&utm_medium=profile) covers FMC/FTD operations.
+They work as a system: every tool can emit findings as syslog, and **Loglight** folds them into kill-chain incidents. Pro and Team tiers (higher limits, more alert channels, team features) are on Whop — **[all products](https://whop.com/nizar-tuanku?utm_source=github&utm_medium=profile)**, 14-day trial on the monitoring and audit tools (RuleForge is sold per project or monthly, with the free edition as its trial), key delivered by DM right after checkout. Running Cisco Secure Firewall? [Firewall Operations Platform](https://whop.com/nizar-tuanku/firewall-ops-platform?utm_source=github&utm_medium=profile) covers FMC/FTD operations.
 
 ### Learn Cisco Secure Firewall, Cisco ISE and more
 
