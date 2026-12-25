@@ -39,11 +39,12 @@ They work as a system: every tool can emit findings as syslog, and **Loglight** 
 
 ### Learn Cisco Secure Firewall, Cisco ISE and more
 
-Every YouTube lesson has a written companion: notes, a lab, a verification checklist and a quiz, with a certificate at the end. Independent training; not affiliated with Cisco. Status on 18 December 2026:
+Study Packs are the written companion to the YouTube lessons: notes, a lab, a checklist and practice questions, with a certificate at the end. Independent training; not affiliated with Cisco. Each Study Pack includes a 110-question mock exam with every option explained. Status on 25 December 2026:
 
 - [**FMC & FTD Study Pack**](https://whop.com/nizar-tuanku/fmc-ftd-study-pack/?utm_source=github&utm_medium=profile&utm_campaign=studypack) — Cisco Secure Firewall for 300-710 SNCF. All 136 lessons in 16 modules are live, including an Exam Gap module. Free labs: [fmc-ftd-labs](https://github.com/nizartuanku/fmc-ftd-labs)
 - [**Cisco ISE Study Pack**](https://whop.com/nizar-tuanku/cisco-ise-study-pack/?utm_source=github&utm_medium=profile&utm_campaign=studypack_ise) — Cisco ISE for 300-715 SISE. 60 of 62 use cases are live, from 802.1X to TrustSec and ZTNA. Free labs: [ise-labs](https://github.com/nizartuanku/ise-labs)
-- In production: SDSI 300-745 design (free labs: [sdsi-labs](https://github.com/nizartuanku/sdsi-labs)), then SSCA 300-740 and SCOR 350-701
+- [**Cisco SDSI Design Study Pack**](https://whop.com/nizar-tuanku/cisco-sdsi-study-pack/?utm_source=github&utm_medium=profile&utm_campaign=studypack_sdsi) — security design for 300-745 SDSI. All 18 lessons are live, one per exam objective, each with a design walkthrough. The videos start on YouTube on 5 January 2027. Free labs: [sdsi-labs](https://github.com/nizartuanku/sdsi-labs)
+- In production: SSCA 300-740 and SCOR 350-701
 - Need a second pair of eyes? [FMC/FTD Health Check](https://whop.com/nizar-tuanku/fmc-ftd-health-check/?utm_source=github&utm_medium=profile) · [Firewall Migration Config Review](https://whop.com/nizar-tuanku/firewall-migration-review/?utm_source=github&utm_medium=profile) — fixed price, async, no access to your systems
 
 ### Writing and video
